@@ -44,9 +44,11 @@ message text
 
 ## Footnotes
 
-`[^1]` after the sentence or word
+`[^1]` or `[^text]` after the sentence or word
 
 `[^1]: footnote text`
+
+`[^text]: footnote text`
 
 ## Definitions
 
